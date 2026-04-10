@@ -1,0 +1,15 @@
+!<!DOCTYPE html>
+<html>
+<head>
+<title>Title of the document</title>
+</head>
+<body>
+ <h1> Товары в категории {{category.title}} </h1>
+  {% for post in posts %}
+  <p> Название: {{post.title}} </p>
+  <p> Содержание: {{post.text}} </p>
+  <p> Изображение: </p>
+  <img src = "{{post.image}}">
+  {% endfor %}
+</body>
+</html>

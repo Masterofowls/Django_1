@@ -10,5 +10,17 @@
     <dir>
     <p> chair </p>
   </dir>
+  {% for post in posts %}
+  <p> Название: {{post.title}} </p>
+  <p> Содержание: {{post.text}} </p>
+  <a href = "{% url 'posts:posts_categories' post.category.id %}">
+  <p> Категория: {{post.category.title}} </p>
+  </a>
+  <p> Изображение: </p>
+  <img src = "{{post.image}}">
+  <a href = "{% url 'posts:posts_details' post.id %}">
+  <h2> Подробнее </h2>
+  </a>
+  {% endfor %}
 </body>
 </html>
